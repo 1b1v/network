@@ -1,6 +1,6 @@
 {
   "lite": {
-    "latestVersion": "0.26.1",
+    "latestVersion": "0.26.3",
     "minSupportedVersion": "0.1.0",
     "criticalReason": "",
     "updateUrl": "https://hangar.papermc.io/Almarel/1b1v",
@@ -10,7 +10,7 @@
     "criticalButtonLabel": "Get Fixed Version"
   },
   "full": {
-    "latestVersion": "0.26.1",
+    "latestVersion": "0.26.3",
     "minSupportedVersion": "0.1.0",
     "criticalReason": "",
     "updateUrl": "https://discord.gg/5WmnrBXY9J",
